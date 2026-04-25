@@ -1,0 +1,27 @@
+{
+  "name": "ai-note-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "14.2.10",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "@radix-ui/react-tabs": "^1.1.1",
+    "lucide-react": "^0.460.0",
+    "markdown-it": "^14.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.7.4",
+    "@types/react": "18.3.11",
+    "@types/react-dom": "18.3.0",
+    "eslint": "8.57.1",
+    "eslint-config-next": "14.2.10",
+    "typescript": "5.6.2"
+  }
+}

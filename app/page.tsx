@@ -1,0 +1,15 @@
+'use client';
+
+import { useEffect } from 'react';
+import { useRouter } from 'next/navigation';
+
+export default function Home() {
+  const router = useRouter();
+
+  // 重定向到对话列表页
+  useEffect(() => {
+    router.push('/chat');
+  }, [router]);
+
+  return null;
+}
